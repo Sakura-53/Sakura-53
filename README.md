@@ -17,22 +17,16 @@
 
 ## 技术栈
 
-> 以下为示例徽章，请根据你的实际技术栈替换。
-
 **编程语言**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **工具与平台**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
@@ -43,28 +37,6 @@
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sakura-53&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Sakura-53&theme=tokyonight&hide_border=true&background=00000000)
-
----
-
-## 近期动态
-
-<!-- 这里可以手动添加你最近在做的事情，或使用 GitHub Actions 自动更新 -->
-
-- 搭建个人 GitHub 主页
-- 规划第一个开源项目
-- 持续学习中
-
----
-
-## 联系我
-
-> 请将下方占位信息替换为你自己的联系方式。
-
-| 平台 | 账号 |
-|------|------|
-| GitHub | [@Sakura-53](https://github.com/Sakura-53) |
-| 邮箱 | your-email@example.com |
-| 博客 | your-blog-url |
 
 ---
 
